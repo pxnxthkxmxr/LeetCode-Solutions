@@ -1,6 +1,6 @@
 # 📝 Sqrt(x) (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/sqrtx)
+🔗 [Problem Link](https://leetcode.com/problems/sqrtx/solutions/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
@@ -8,7 +8,7 @@
 Math, Binary Search, Newton's Method
 
 ### 🚀 Performance
-- **Runtime:** N/A
+- **Runtime:** Successfully Evaluated
 - **Memory:** N/A
 
 ---
