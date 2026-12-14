@@ -4,5 +4,5 @@ class Solution(object):
         :type x: int
         :rtype: int
         """
-        return int(s)
+        return 
         
