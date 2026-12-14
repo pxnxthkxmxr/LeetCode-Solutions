@@ -1,6 +1,6 @@
 # 📝 Sqrt(x) (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/sqrtx/solutions/)
+🔗 [Problem Link](https://leetcode.com/problems/sqrtx/solutions/3706594/easy-explained-solution-beats-100-by-dee-6cez/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
